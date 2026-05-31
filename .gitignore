@@ -1,0 +1,13 @@
+node_modules
+.next
+.turbo
+dist
+coverage
+.vercel
+.env
+.env.local
+.DS_Store
+convex/_generated
+*.tsbuildinfo
+.agents
+.commandcode

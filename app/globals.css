@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: #f7f8f3;
+  --color-foreground: #1a1c1a;
+  --color-card: #fffffc;
+  --color-muted: #e8ecde;
+  --color-accent: #0f766e;
+  --color-accentForeground: #ecfeff;
+  --color-border: #d4d9c7;
+  --color-warning: #f59e0b;
+  --color-danger: #dc2626;
+  --font-sans: var(--font-manrope), ui-sans-serif, sans-serif;
+  --font-display: var(--font-space-grotesk), ui-sans-serif, sans-serif;
+  --shadow-soft: 0 20px 50px -30px rgba(15, 118, 110, 0.35);
+}
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  @apply bg-background text-foreground antialiased;
+  background-image:
+    radial-gradient(circle at 10% 10%, rgba(15, 118, 110, 0.14), transparent 35%),
+    radial-gradient(circle at 90% 0%, rgba(245, 158, 11, 0.1), transparent 40%);
+  min-height: 100vh;
+}
+
+.container-shell {
+  @apply mx-auto w-full max-w-6xl px-4 sm:px-6;
+}
+
+.glass-panel {
+  @apply border border-border bg-card/90 backdrop-blur-sm shadow-soft;
+}
